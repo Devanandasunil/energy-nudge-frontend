@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/energy-nudge-frontend/static/css/main.9aba3ea2.css",
+    "main.js": "/energy-nudge-frontend/static/js/main.43b3c0ac.js",
+    "static/js/239.78cf2fa1.chunk.js": "/energy-nudge-frontend/static/js/239.78cf2fa1.chunk.js",
+    "static/js/977.fe6814f6.chunk.js": "/energy-nudge-frontend/static/js/977.fe6814f6.chunk.js",
+    "static/js/455.f2f4c7f6.chunk.js": "/energy-nudge-frontend/static/js/455.f2f4c7f6.chunk.js",
+    "static/media/logo-top.jpg": "/energy-nudge-frontend/static/media/logo-top.6bde1bbf54ebd1e161d8.jpg",
+    "static/media/bg_img.jpg": "/energy-nudge-frontend/static/media/bg_img.7195697dd9d20802383d.jpg",
+    "index.html": "/energy-nudge-frontend/index.html",
+    "main.9aba3ea2.css.map": "/energy-nudge-frontend/static/css/main.9aba3ea2.css.map",
+    "main.43b3c0ac.js.map": "/energy-nudge-frontend/static/js/main.43b3c0ac.js.map",
+    "239.78cf2fa1.chunk.js.map": "/energy-nudge-frontend/static/js/239.78cf2fa1.chunk.js.map",
+    "977.fe6814f6.chunk.js.map": "/energy-nudge-frontend/static/js/977.fe6814f6.chunk.js.map",
+    "455.f2f4c7f6.chunk.js.map": "/energy-nudge-frontend/static/js/455.f2f4c7f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9aba3ea2.css",
+    "static/js/main.43b3c0ac.js"
+  ]
+}
